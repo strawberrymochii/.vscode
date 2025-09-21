@@ -4,6 +4,20 @@
     }
 }
 
+@keyframes fadeIn{
+    0%{
+        opacity: 0;
+    }
+
+    100%{
+        opacity: 1;
+    }
+}
+
+.fade-in{
+    animation: 1.5s fadeIn;
+}
+
 header{
     padding-bottom: 5%;
 
@@ -16,21 +30,21 @@ header{
     margin-top: -2%;
     margin-bottom: -2%;
     padding: 7%;
-    background-image: url(https://foollovers.com/mat/food/db03-bg-strawberry.gif), url(https://foollovers.com/mat/food/db03-bg-strawberry.gif);
-    background-position: top, bottom;
-    background-repeat: repeat-x;
-    border-style: dotted;;
-    border-color: #afcba2;
-    border-width: 0.1em;
+    background-image: url(https://plus.unsplash.com/premium_vector-1724869485270-31adb46fce06?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-position: center;
+    background-size: contain;
+    border-style: dotted;
+    border-color: #a5d68e;
+    border-width: 0.2em;
+    box-shadow: 0 0 0.2em rgb(96, 208, 96);
 }
 
 body{
-    background-image: url(https://foollovers.com/mat/dot02/b17-bg-polkadot.gif);
+    background-image: url(https://sadhost.neocities.org/images/tiles/heartpinkpas.gif);
     background-attachment: fixed;
     margin: 10%; 
 }
 .box02{
-background:url(back01.gif);
 background-color: rgb(255, 188, 209);
 border:solid 0.01em #949494;
 margin:1em 0;
@@ -40,8 +54,8 @@ box-shadow: rgb(197, 189, 192) 0.3em 0.3em;
 }
 .box-inner{
 background:#fff;
-border-bottom:0.2em dashed #afcba2;
-border-top:0.2em dashed #afcba2;
+border-bottom:0.2em dashed #a5d68e;
+border-top:0.2em dashed #a5d68e;
 box-shadow:0 4px 0 #fff,0 -4px 0 #fff;
 padding: 2em 5em;
 width: auto;
@@ -55,7 +69,7 @@ width: auto;
 .container{
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(15em, 1fr));
-    row-gap: 10%;
+    row-gap: 3%;
     column-gap: 5%;
     padding-bottom: 10%;
     width: 100%;
@@ -68,9 +82,16 @@ width: auto;
     display: block;
     margin-left: auto;
     margin-right: auto;
-
+    border-style: solid;
+    border-width: 2%;
+    border-color: rgb(255, 219, 219);
+    transition: transform 0.2s;
 }
 
+
+img:hover{
+    transform: scale(1.03);
+}
 h1{
     font-family: 'gamja flower', cursive;
     font-weight: 100;
@@ -89,11 +110,12 @@ h1{
     border-color: rgb(255, 219, 219);
     border-style: solid;
     border-width: 2%;
-    width: 7.8em;
+    width: 8em;
     margin-left: auto;
     margin-right: auto; 
     margin-top: 0.1%;
- 
+    background-color: papayawhip;
+    transition: background-color, box-shadow 0.2s;
 
 }
 
@@ -103,12 +125,19 @@ a:link {
     color:rgb(0, 0, 0);
     text-decoration: none;
     width: fit-content;
-    transition: 0.3s;
+    transition: 0.2s;
 
 }
 
 a:hover {
     color:rgb(255, 61, 97);
+}
+
+h3:hover{
+    background-color: rgb(212, 245, 196);
+    /* box-shadow: rgb(204, 191, 191) 0.1em 0.1em; */
+    border-color: #ffedf5;
+    box-shadow: 0 0 0.6em #ffaebf;
 }
 
 
