@@ -1,0 +1,27 @@
+.explain{
+    text-align: center;
+}
+
+.recipe.card{
+    display: flex;
+    flex-direction: row;
+    align-content: center;
+    margin: 3%;
+    padding: 2%;
+    justify-content: space-around;
+    align-items: center;
+    border-style: solid;
+
+}
+
+
+.recipe.card img{
+    width: 25em;
+    height: 20em;
+    object-fit: cover;
+}
+
+.text{
+    width: 25em;
+    
+}
