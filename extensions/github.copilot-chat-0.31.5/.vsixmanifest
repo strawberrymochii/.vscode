@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 	<PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011" xmlns:d="http://schemas.microsoft.com/developer/vsx-schema-design/2011">
 		<Metadata>
-			<Identity Language="en-US" Id="copilot-chat" Version="0.31.4" Publisher="GitHub" />
+			<Identity Language="en-US" Id="copilot-chat" Version="0.31.5" Publisher="GitHub" />
 			<DisplayName>GitHub Copilot Chat</DisplayName>
 			<Description xml:space="preserve">AI chat features powered by Copilot</Description>
 			<Tags>ai,openai,codex,pilot,snippets,documentation,autocomplete,intellisense,refactor,javascript,python,typescript,php,go,golang,ruby,c++,c#,java,kotlin,co-pilot,keybindings,debuggers,json,chat-participant,tools,language-model-tools,language-models,ignore,markdown,__ext_copilotmd,chatReplay,ChatReplay,__ext_chatReplay.json,__ext_chatreplay.json</Tags>
