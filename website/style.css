@@ -130,11 +130,12 @@ img:hover{
     transform: scale(1.03);
 }
 h1{
-    font-family: 'gamja flower', cursive;
+    font-family: 'Times New Roman', Times, serif;
     font-weight: 100;
-    font-size: 300%;
+    font-size: 5em;
     text-align: center;
     margin: 1%;
+    color: rgb(144, 116, 87);
 }
 
 .container h3{
